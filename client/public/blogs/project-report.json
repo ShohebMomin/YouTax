@@ -1,0 +1,30 @@
+[
+    {
+        "id": "project-report",
+        "img": "/Images/project-report.jpg",
+        "title": "PROJECT REPORT",
+        "subtitle": "Project Report",
+        "heading": "",
+        "content": "Information today is the most important tool which plays a vital role when it comes to developing a business or starting any startup, or enterprise. The project report is a document that holds constructive information about everything necessary for the development, expansion, or growth of a business or enterprise. It serves as a blueprint for all the operations necessary for a business. It is an important document as it helps in developing the business idea into a productive enterprise. In simple terms, a project report is a document that defines the strategies or plan of action for successful project implementation.",
+        "sections": [
+            {
+                "heading":"Essential Elements in any detailed Project Report?",
+                "content":"A detailed project report is a very important document for any budding entrepreneur. Therefore it is very important that it holds all the key information which helps to develop, expand or grow the business. Following are a few elements that are absolutely necessary for the purpose of building a detailed project report:",
+                "points": [
+                    "Introduction: Project information, history, properties, proprietor details, mission statement, etc.",
+                    "Raw Materials: Detailed list of all the necessary raw materials. Cost or rates of the raw material. Required quantity and quality of the raw material.",
+                    "Manufacturing Techniques: Process of manufacture, flow sheet diagram details.",
+                    "Financial Details: Detailed information about the cost of raw materials cost of building and manufacturing machinery. Cash flow statement, break-even point, etc."
+                ]
+            },
+            {
+                "heading": "",
+                "content": "Information details of the product like future or present demand, market potential regarding imports or exports, availability of raw material and manpower, overall cost, payback period, etc. is absolutely necessary for any entrepreneur. Therefore it is very important that your project report is highly detailed and well-constructed. We at YouTax with the help of our expert consultants make sure that the project report is well constructed taking into consideration the changing Indian market and the developing business opportunities in India."
+            },
+            {
+                "heading": "",
+                "content": "We at **YouTax with the help of our reliable business consultants** will make sure that your project report contains all the necessary details as per your business requirement. All you have to do is reach out to us on our website [youtax.in](https://www.youtax.in) or call us on our contact number **+(91) 8421447373**"
+            }
+        ]
+    }
+]

@@ -1,0 +1,144 @@
+[
+    {   
+        "id": "income-tax-audit",
+        "img": "/Images/magnifying.jpg",
+        "title": "Income Tax Audit",
+        "subtitle": "Affordable Income Tax Audit Services Tailored to Your Needs",
+        "heading": "Audit?",
+        "content": "To understand what a tax audit is, it is important to understand the term “audit”. In layman’s terms, an audit can be understood as an official inspection of the accounts of an individual or an organization. But to formally define an **audit, it is a systematic, documented, and independent process for obtaining evidence to confirm the accuracy of the financial statements provided by an organization.** An audit can be done internally, by the employees of the organization by an independent auditor, or by an organization externally. An external inspection is usually preferred to check if there is no fraud committed while maintaining the books of accounts",
+        "sections": [
+            {
+                "heading": "Tax Audit?",
+                "content": "The tax audit as the name suggests is an official inspection of the accounts of any profession or business carried out by an individual or an organization but with the view of **Income Tax, which means, an audit conducted to analyze the accuracy of Income Tax returns of the individuals profession or business.** In a broader sense, a tax audit is done to ensure that the books of accounts are been correctly maintained and also to get the certification of the same, to check if any malpractices were committed while filing Income Tax returns, and to report, all the details required under the Income Tax law regarding tax depreciation, Compliance, etc. It is mandatory to do a tax audit under the provisions of the Income Tax Act in India, to ensure that the organization or an individual complies with the laws provided under the act regarding Income Tax."
+            },
+            {
+                "heading": "Who Conducts A Tax Audit?",
+                "content": "Tax audits are conducted by a Chartered Accountant (CA) or by a firm of Chartered Accountants. YouTax provides you with a team of highly professional and experienced individuals who will consult you through the whole process of a tax audit. Here at You Tax, we are determined to provide you with the easiest and quickest way to audit your tax. Want to get your tax audited? You Tax is your one-stop solution. All you have to do is contact us via **+(91) 8421447373** or visit our website [**Youtax.in**](https://www.Youtax.in)."
+            },
+            {
+                "heading": "Who Should Do A Tax Audit?",
+                "content": "**Not everyone needs to get a tax audit done, but everyone can certainly file for an Income Tax return.** However, under Section 44 B of the Income Tax Act, that class of people for whom it is mandatory to file an Income tax audit has been mentioned. To narrow it down, the **following is the list of persons to whom it is mandatory to get their accounts audited:**",
+                "points": [
+                    {
+                        "type": "For persons carrying on a business:",
+                        "conditions": [
+                            "If the gross **earning or turnover of your business is above 1 crore** in the Financial Year. (The threshold limit of turnover for a tax audit is increased to Rs. 10 crores if the cash transactions are up to 5 percent of total gross receipts and payments).",
+                            "If your business falls under presumptive taxation mentioned in Section 44 AE (Retail businesses), 44 BB (business of exploration, etc., of mineral oils), or 44 BBB (business of civil construction, etc., in certain turnkey power projects). An audit is necessary when you claim profits to be less than the prescribed limit under the Presumptive Taxation Scheme.",
+                            "If your business falls under presumptive taxation mentioned in Section 44 AD (business on presumptive basis). When you claim that the taxable income has been below the limits specified per the presumptive taxation and income exceeds the basic threshold limit, an audit is necessary.",
+                            "If your business is falling under presumptive taxation mentioned in Section 44 AD and is declaring profits as per the Presumptive Taxation Scheme. If the gross receipts or turnover exceeds Rs. 2 crores in a Financial Year an audit is necessary."
+                        ]
+                    },
+                    {
+                        "type": " For Persons In Certain Professions:",
+                        "conditions": [
+                            "If you carry on a profession in which **your gross income is more than 50 lakhs** in a Financial Year.",
+                            "If your profession falls under presumptive taxation mentioned in Section 44 ADA. When you claim profits to be less than the stipulated limit under the Presumptive Taxation Scheme and when you claim that the income is more than the amount up to which Income Tax is not chargeable, an audit is necessary."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Who Does Not Require A Tax Audit?",
+                "points": [
+                    " If  the assessee is a non-resident and is engaged in the shipping business (Section 44 B)",
+                    " If  the assessee is a non-resident and is engaged in the business of operation of aircraft (Section 44 BBA)",
+                    " If any taxpayer has had his books of accounts audited under any other law than the Income Tax Law, he is not required to carry on a tax audit.",
+                    " If your business is falling under presumptive taxation mentioned in Section 44 AD and is declaring profits as per the Presumptive Taxation Scheme and if the gross receipts or turnover does not exceed Rs. 2 crores in a Financial Year, it is not necessary to carry on a tax audit."
+                ]
+            },
+            {
+                "heading": "What Is The “Presumptive Taxation Scheme”?",
+                "content": "**The government of India came up with a Presumptive Taxation Scheme in order to make filing taxes easier for small businessmen and professionals.** This scheme gives the liberty not to maintain books of accounts. Your income is calculated on a presumptive basis instead, provided your turnover is below a stipulated limit under the Income Tax Act. Any person opting for this scheme to file the Income-tax return has to declare his income at a prescribed rate, in return he is relieved from maintaining those books of accounts. The Income Tax Act has defined this scheme under three sections- Section 44-AD, 44-ADA, and 44-AE, based on the type of businesses and professions."
+            },
+            {
+                "heading": "How To Get Your Tax Audit Done?",
+                "content": "To get a tax audit done, there are a few forms that are to be submitted compulsorily. These forms are prescribed by the Income Tax Act under Section 44 AB",
+                "points": [
+                    "Form 3 CA – If any law other than the Income Tax Law has mandated the taxpayer carrying on a business or a profession to carry on a tax audit",
+                    "Form 3 CB – If the taxpayer carrying on a business or a profession is conducting a tax audit under the Income Tax law.",
+                    "Form 3 CD – It is a detailed statement of various aspects of the business and its transactions.",
+                    "Form 3 CE – This form is to be filled by Non –residential Indians and foreign companies receiving royalties or fees for technical services from the Indian government"
+                ]
+            },
+            {
+                "heading": "When To Get Your Tax Audit Report?",
+                "content": "The due date to get the tax audit report for all taxpayers is the 30th of September of the assessment year. For all the international transactions it is the 31st of October of the assessment year. "
+            }
+        ],
+        "contact": {
+            "content": "**YouTax is a one-stop solution for all your taxation and finance-related problems.** Contact us at **+(91) 8421447373** or visit us on our website [youtax.in](https://www.youtax.in) and get your tax audited in no time."
+        }
+    },
+
+    {
+        "id": "company-audit",
+        "img": "/Images/company-audit.jpg",
+        "title": "Company Audit",
+        "subtitle": "Best Company Audit Services in Pune for Financial Accuracy",
+        "heading": "Audit?",
+        "content": "In order to understand what a company audit is, it is important to understand the term “audit”. In layman's terms, an audit can be understood as an official inspection of the accounts of an individual or an organization. But to formally define an audit, it is a systematic, documented, and independent process for obtaining evidence in order to confirm the accuracy of the financial statements provided by an organization. An audit can be done internally, by the employees of the organization or by an independent auditor, or by an organization externally. An external inspection is usually preferred to check if there is no fraud committed while maintaining the books of accounts.",
+        "sections": [
+            {
+                "heading": "What is a Company Audit?",
+                "content": "Among all the statutory audits, company audits are the most famous. Company Audits are done with the objective of reporting the state of the company’s accounts and finance to the regulatory authority. The Company Audits are governed by the Companies Act, of 2013. The audit report forms have their own set of rules and instructions which are set by the government and are to be followed thoroughly while filing for a company audit. This is where you need to have a financial assessment and [**Youtax**](https://www.youtax.in) is exactly the place to be. Our reliable financial experts will provide you with proper consultation and make sure your company gets audited on time."
+            },
+            {
+                "heading": "How do get your company audited?",
+                "content": "Every Company registered under the Companies Act has to be audited. The company has to be audited by a practicing Chartered Account. The appointment of an auditor for the purpose is mandatory. As per Section 228 of the Companies Act, 1956, where the company has a branch office, its accounting should also be audited. The audit of accounts of the branch can be done either by the company auditor or by any other person who is qualified to act as the company’s auditor."
+            }
+        ]
+    },
+    {
+        "id": "company-incorporation",
+        "img": "/Images/company-incorporation.png",
+        "title": "Company Incorporation",
+        "subtitle": "Best Company Registration Services in Pune for Quick and Easy Setup",
+        "heading": "Best Company Registration Services in Pune for Quick and Easy Setup",
+        "content": "The incorporation of any company has to be carried out according to the Companies Act. It is the basic statute established by the Government of India to carry out all the companies’ related affairs. Section 2, clause (20) of the Companies Act, 2013 has defined the term ‘company’ as “a company incorporated under this Act or under any previous company law”. It simply means that the incorporation of any company in India has to be according to the guidelines established under this Act. At the same time, there are also a lot of unregistered companies functioning, but the credibility of any company not registered under this Act is always questioned.",
+        "sections": [
+            {
+                "heading": "What is the incorporation of a company?",
+                "content": "Incorporation basically means giving a company its own separate legal identity. In laymen’s terms, it is a legal process to convert a company into an individual legal person. Company incorporation therefore can be defined as a process of constituting a company and thus converting it into a legal corporation. By incorporating a company, all the natural legal rights a person holds are acquired by the said company. It means that the company, like a person, can be sued or can sue; it can sign contracts, buy and sell property on its own and much more. The legal capacity of the company thus widens, making it a “juristic person” under the Companies Act."
+            },
+            {
+                "heading": "Why is it beneficial to incorporate a company?",
+                "content": "Other than the acquisition of natural legal rights, there are other benefits as well. For instance, after incorporation, the company acquires “perpetual succession”, which means that unless and until it is dissolved legally, the said company cannot cease to exist. The death or departure of any member cannot affect its existence. \n\nCompany incorporation also creates a limited liability towards its members regarding the debts of the company, unless there is a contractual agreement for unlimited liability, the terms and conditions can vary the liability of the members. The incorporation also settles down the issue of transformation of ownership and shares whenever there is a death or departure of any member. Benefits on tax, borrowing capacity, management ability and much more can be achieved once the company is incorporated.\n\n **The incorporation of a company definitely helps** your business grow. We at **YouTax** have a team of financial experts who will consult you regarding the incorporation of your company. **YouTax will not only help you understand the whole process** but will conduct incorporation for you in a fast and hassle-free manner. All you have to do is reach out to us at our contact number **+(91) 8421447373** or visit our website **youtax.in.**"
+            },
+            {
+                "heading": "Types of companies that get incorporated",
+                "content": "Following are a few types of companies to get incorporated in India: \n\n **Public Limited Companies:** Those companies are publicly traded and are usually owned by the stockholders, who are members of the general public. A minimum of seven members are required to establish such a company. \n\n **Private Limited Company:** Those companies are privately owned by a few individuals. Such companies are not publicly traded. A minimum of two members are required to establish such a company unless it is an OPC. \n\n **One-Person Company (OPC):** The government has provided an option of a “One Person Company” for those individuals who wish to own the company by themselves and no one else. It falls under the domain of a private company that is owned by one single person."
+            },
+            {
+                "heading":"How to get the company incorporated?",
+                "content": "The procedure of getting a company incorporated is easy yet complex. To briefly summarize, the company has to be registered by the said promotor in the government agency named Registrar of Company (ROC). The said promotor has to file an INC 32 form with certain attachments like MOA, AOA, and other documents. Once the form is filed and approved by the ROC, a certificate of incorporation and CIN number is generated by the ROC for the said company, which is proof that the said company has come into existence formally. The incorporation of the company thus creates credibility for the said company."
+            }
+        ]
+    },
+    {
+        "id": "gst-e-filing",
+        "img": "/Images/company-incorporation.png",
+        "title": "GST e Filing",
+        "subtitle": "Affordable Online GST Filing and Return Services for Your Business",
+        "heading": "Affordable Online GST Filing and Return Services for Your Business",
+        "content": "Good and Service Tax Act enacted in 2017 is the recent development for the reformation of indirect taxes in the country. Previously the country levied two types of taxes on the public, Direct Tax, and Indirect Tax. GST is an indirect tax that has replaced other indirect taxes like VAT, Service Tax and Excise Tax. Formulated with an aim to implement “one country one tax”, Goods and Service Tax has now become a single indirect tax law for the entire country.\n\n It has helped improve the competitiveness of products in the market by eliminating several taxes and leveeing just one tax, which is the GST. Moreover, it has fastened the whole process of return filings, applications for refunds, etc. by accommodating an online portal to carry out the same. GST is an attempt by the government to increase the base of taxpayers and improvise the regulation of indirect taxation in the country.",
+        "sections": [
+            {
+                "heading": "What are the Components of GST?",
+                "content": "Following are the taxes applicable under the Good and Service Tax:",
+                "points": [
+                    { 
+                    "type": "GST:-",
+                    "conditions": ["The tax collected by the Central Government on all transactions within the state."]},
+                    {
+                        "type": "SGST:-",
+                        "conditions": ["The tax collected by the State Government on all transactions within the state."]
+                    },
+                    {
+                        "type": "IGST:-",
+                        "conditions": ["The tax collected by the Central Government on all the transactions within two different states (E.g.- Transactions between the states of Maharashtra and Uttar Pradesh). \n The tax collected by the Central Government on all the transactions within two different states (E.g.- Transactions between the states of Maharashtra and Uttar Pradesh).For all the transactions within the sale, the tax collected would be divided between the Central and State governments. For those inter-state transactions, the tax levied would be collected by the Central Government. The Central Government will then share the collected tax (IGST) with the state. In the matter of inter-state transactions, since more than one state is involved the Central Government shares the tax with the state that holds the destination of the goods."]
+                    }
+                ]
+            }
+        ]
+    }
+]

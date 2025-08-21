@@ -1,0 +1,72 @@
+[
+    {
+        "id": "income-tax-audit",
+        "img": "/Images/magnifying.jpg",
+        "title": "Income Tax Audit",
+        "subtitle": "Affordable Income Tax Audit Services Tailored to Your Needs",
+        "heading": "Audit?",
+        "content": "To understand what a tax audit is, it is important to understand the term “audit”. In layman’s terms, an audit can be understood as an official inspection of the accounts of an individual or an organization. But to formally define an **audit, it is a systematic, documented, and independent process for obtaining evidence to confirm the accuracy of the financial statements provided by an organization.** An audit can be done internally, by the employees of the organization by an independent auditor, or by an organization externally. An external inspection is usually preferred to check if there is no fraud committed while maintaining the books of accounts",
+        "sections": [
+            {
+                "heading": "Tax Audit?",
+                "content": "The tax audit as the name suggests is an official inspection of the accounts of any profession or business carried out by an individual or an organization but with the view of **Income Tax, which means, an audit conducted to analyze the accuracy of Income Tax returns of the individuals profession or business.** In a broader sense, a tax audit is done to ensure that the books of accounts are been correctly maintained and also to get the certification of the same, to check if any malpractices were committed while filing Income Tax returns, and to report, all the details required under the Income Tax law regarding tax depreciation, Compliance, etc. It is mandatory to do a tax audit under the provisions of the Income Tax Act in India, to ensure that the organization or an individual complies with the laws provided under the act regarding Income Tax."
+            },
+            {
+                "heading": "Who Conducts A Tax Audit?",
+                "content": "Tax audits are conducted by a Chartered Accountant (CA) or by a firm of Chartered Accountants. YouTax provides you with a team of highly professional and experienced individuals who will consult you through the whole process of a tax audit. Here at You Tax, we are determined to provide you with the easiest and quickest way to audit your tax. Want to get your tax audited? You Tax is your one-stop solution. All you have to do is contact us via **+(91) 8421447373** or visit our website [**Youtax.in**](https://www.Youtax.in)."
+            },
+            {
+                "heading": "Who Should Do A Tax Audit?",
+                "content": "**Not everyone needs to get a tax audit done, but everyone can certainly file for an Income Tax return.** However, under Section 44 B of the Income Tax Act, that class of people for whom it is mandatory to file an Income tax audit has been mentioned. To narrow it down, the **following is the list of persons to whom it is mandatory to get their accounts audited:**",
+                "points": [
+                    {
+                        "type": "For persons carrying on a business:",
+                        "conditions": [
+                            "If the gross **earning or turnover of your business is above 1 crore** in the Financial Year. (The threshold limit of turnover for a tax audit is increased to Rs. 10 crores if the cash transactions are up to 5 percent of total gross receipts and payments).",
+                            "If your business falls under presumptive taxation mentioned in Section 44 AE (Retail businesses), 44 BB (business of exploration, etc., of mineral oils), or 44 BBB (business of civil construction, etc., in certain turnkey power projects). An audit is necessary when you claim profits to be less than the prescribed limit under the Presumptive Taxation Scheme.",
+                            "If your business falls under presumptive taxation mentioned in Section 44 AD (business on presumptive basis). When you claim that the taxable income has been below the limits specified per the presumptive taxation and income exceeds the basic threshold limit, an audit is necessary.",
+                            "If your business is falling under presumptive taxation mentioned in Section 44 AD and is declaring profits as per the Presumptive Taxation Scheme. If the gross receipts or turnover exceeds Rs. 2 crores in a Financial Year an audit is necessary."
+                        ]
+                    },
+                    {
+                        "type": " For Persons In Certain Professions:",
+                        "conditions": [
+                            "If you carry on a profession in which **your gross income is more than 50 lakhs** in a Financial Year.",
+                            "If your profession falls under presumptive taxation mentioned in Section 44 ADA. When you claim profits to be less than the stipulated limit under the Presumptive Taxation Scheme and when you claim that the income is more than the amount up to which Income Tax is not chargeable, an audit is necessary."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Who Does Not Require A Tax Audit?",
+                "points": [
+                    " If  the assessee is a non-resident and is engaged in the shipping business (Section 44 B)",
+                    " If  the assessee is a non-resident and is engaged in the business of operation of aircraft (Section 44 BBA)",
+                    " If any taxpayer has had his books of accounts audited under any other law than the Income Tax Law, he is not required to carry on a tax audit.",
+                    " If your business is falling under presumptive taxation mentioned in Section 44 AD and is declaring profits as per the Presumptive Taxation Scheme and if the gross receipts or turnover does not exceed Rs. 2 crores in a Financial Year, it is not necessary to carry on a tax audit."
+                ]
+            },
+            {
+                "heading": "What Is The “Presumptive Taxation Scheme”?",
+                "content": "**The government of India came up with a Presumptive Taxation Scheme in order to make filing taxes easier for small businessmen and professionals.** This scheme gives the liberty not to maintain books of accounts. Your income is calculated on a presumptive basis instead, provided your turnover is below a stipulated limit under the Income Tax Act. Any person opting for this scheme to file the Income-tax return has to declare his income at a prescribed rate, in return he is relieved from maintaining those books of accounts. The Income Tax Act has defined this scheme under three sections- Section 44-AD, 44-ADA, and 44-AE, based on the type of businesses and professions."
+            },
+            {
+                "heading": "How To Get Your Tax Audit Done?",
+                "content": "To get a tax audit done, there are a few forms that are to be submitted compulsorily. These forms are prescribed by the Income Tax Act under Section 44 AB",
+                "points": [
+                    "Form 3 CA – If any law other than the Income Tax Law has mandated the taxpayer carrying on a business or a profession to carry on a tax audit",
+                    "Form 3 CB – If the taxpayer carrying on a business or a profession is conducting a tax audit under the Income Tax law.",
+                    "Form 3 CD – It is a detailed statement of various aspects of the business and its transactions.",
+                    "Form 3 CE – This form is to be filled by Non –residential Indians and foreign companies receiving royalties or fees for technical services from the Indian government"
+                ]
+            },
+            {
+                "heading": "When To Get Your Tax Audit Report?",
+                "content": "The due date to get the tax audit report for all taxpayers is the 30th of September of the assessment year. For all the international transactions it is the 31st of October of the assessment year. "
+            }
+        ],
+        "contact": {
+            "content": "**YouTax is a one-stop solution for all your taxation and finance-related problems.** Contact us at **+(91) 8421447373** or visit us on our website [youtax.in](https://www.youtax.in) and get your tax audited in no time."
+        }
+    }
+]

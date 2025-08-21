@@ -1,0 +1,61 @@
+[
+    {
+        "id": "tds-preparation-and-e-filing",
+        "img": "/Images/tds-preparation-and-e-filing.jpg",
+        "title": "TDS Preparation and E-Filling",
+        "subtitle": "How to Prepare TDS Returns—Get Expert Guidance with YouTax",
+        "heading": "How to Prepare TDS Returns—Get Expert Guidance with YouTax",
+        "content": "**The tax deducted at the very source of the income is nothing but TDS.** Tax Deducted at Source is a concept introduced in order to collect income tax in advance. It can be deducted by any person who makes a payment of a specified nature like a salary, interest, professional fees, etc. to any other person. That person who makes such payments is called a deductor and the person to whom such payments are made is called a deductee. The deductor will collect the tax at the source and has to convey the same to the Government.\n\n The deductee will then receive the net amount after the deduction of TDS. Like every person, when the deductee will file his income tax return with the gross amount of his income, his final tax liability is adjusted with the amount of TDS. The deductee thus takes credits for the amount paid on his behalf i.e. the TDS.",
+        "sections": [
+            {
+                "heading": "Who should deduct TDS?",
+                "content": "Any person who makes payments of a specified nature provided under the provisions of the Income Tax Act, 1961, is liable to deduct tax at source. For most payments TDS rates are provided in the Income Tax Act. The deductor has to deduct TDS according to these rates. \n\n Also, no TDS has to be deducted if the person making payments is an individual or a Hindu Undivided Family (HUF) whose books are not needed to be maintained. However, if an individual or HUF is making a rent payment exceeding Rs.50,000 per month, they are required to deduct tax at the source. Such deductors need not apply for TAN (Tax Deduction Account Number). \n\n The employer deducts TDS as per the income tax slab rates applicable to the salary of the employee. Banks deduct 10% TDS on interest income if PAN is provided. In case PAN is not provided then 20%. You have to submit for 15G and 15H to the banks to avoid such deductions if your total taxable income is below the taxable limit you are not liable to pay tax."
+            },
+            {
+                "heading": "",
+                "content": "**Following are the examples where TDS should “not” be deducted**",
+                "points": [
+                    "Payment to Government agencies",
+                    "Interest earned on investment schemes like NSC, VPS, etc.",
+                    "On declaration on form 15G or 15H",
+                    "Certificate issued by Income Tax Officer under section 197 of the Income Tax Act",
+                    "Interest earned through deposits or through saving accounts opened in cooperative societies",
+                    "Exempt Incomes (Incomes that are not chargeable to tax as per income Tax Law)"
+                ]
+            },
+            {
+                "heading": "What is a TDS certificate?",
+                "content": "TDS certificates are details of various transactions between the deductor and the deductee. It is the certificate of deduction of tax at source and issued on deduction of tax by the deductor on behalf of the deductee. It is mandatory to issue these certificates to Taxpayers. After successfully filing for a TDS return one shall receive these certificates, which is necessary while claiming credits while filing the annual income tax liability of the taxpayer."
+
+            },
+            {
+                "heading": "",
+                "content": "**Following are the certificates one receives depending upon the nature of payment done**",
+                "points":[
+                    "Form 16 – TDS on salary payment",
+                    "Form 16A – TDS on non-salary payment",
+                    "Form 16B – TDS on sale of property",
+                    "Form 16C – TDS on rent"
+                ]
+            },
+            {
+                "heading": "How to file for a TDS return?",
+                "content": "Following are the forms one needs to file depending on the nature of the payment and the due dates by which the form has to be filed in order to file TDS and receive the TDS certificate:",
+                "points": [
+                    "Form - 24Q for TDS on salary payment \n\n Due Date - 31st July (Quarter 1), 31st October (Quarter 2), 31st January (Quarter 3), 31st May (Quarter 4)",
+                    "Form - 27Q for TDS on payments made to non-residents except salaries \n\nDue Date - 31st July (Quarter 1), 31st October (Quarter 2), 31st January (Quarter 3), 31st May (Quarter 4)",
+                    "Form – 26QB for TDS on sale of property \n\n Due Date – 30 days from the end of the month in which TDS is deducted",
+                    "Form – 26QC for TDS on rent \n\n Due Date – 30 days from the end of the month in which TDS is deducted"
+                ]
+            },
+            {
+                "heading": "",
+                "content": "The filing of TDS is a prolonged process, where various forms have to be filed depending on the nature of the payment made. It is a tedious procedure and can easily go wrong. Therefore it is recommended to opt for a financial expert while filing your TDS."
+            },
+            {
+                "heading": "",
+                "content": "**Here at YouTax, we assist you to file your TDS without any complications.** We provide the best financial expert for the same. You can reach out to us by visiting our website or just give us a call at the following number:- **+(91) 8421447373.**"
+            }
+        ]
+    }
+]
