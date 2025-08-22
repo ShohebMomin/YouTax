@@ -117,106 +117,129 @@ const servicesList = [
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [isActive, setIsActive] = useState(false)
+  const [isActive, setIsActive] = useState(false);
   const listElement = [
     {
       id: "events",
       name: "Events",
-      link: ""
+      link: "",
     },
     {
       id: "about-us",
       name: "About-Us",
-      link: ""
+      link: "",
     },
     {
       id: "services",
-      name:"Services",
+      name: "Services",
       link: "services/income-tax-audit",
       dropdown: true,
-      children: servicesList
+      children: servicesList,
     },
     {
       id: "free-sign-up",
       name: "Free Sign Up",
-      link: ""
+      link: "",
     },
     {
       id: "login",
       name: "Login",
-      link: ""
+      link: "",
     },
     {
       id: "contact",
       name: "Contact",
-      link: ""
-    }
-  ]
+      link: "",
+    },
+    {
+      id: "career",
+      name: "Career",
+      link: "career",
+    },
+  ];
 
   const renderMenu = () => {
     return (
       <ul id="navbar-elments" className="md:flex gap-10 font-bold">
-          {listElement.map((element, index) => (
-            // rendering nav element if they have dropdown
-            element.dropdown ? (
-              <li className="relative group" id={element.id} key={element.id}>
-                <button onClick={() => setIsActive(!isActive)} className="hover:text-blue-500 flex items-center">
-                  <Link to="services/income-tax-audit">{element.name}</Link>
-                  <ChevronDown className="ml-1 w-4 h-4" />
-                </button>
-                 {/* Dropdown Menu */}
-                <ul className={`p-2 md:py-5 space-y-2 absolute z-50 left-0 mt-2 w-80 h-80 bg-white text-black overflow-y-auto shadow-md font-semibold  ${isActive? "visible" : "invisible"} group-hover:opacity-100 group-hover:visible transition duration-300 ease-in-out`}>
-                  {element.children.map((service, index) => (
-                    <li
-                      key={service.id}
-                      className="hover:bg-gray-100 hover:text-blue-500 hover:translate-x-2 transform transition-transform duration-300 ease-in-out"
-                    >
-                      <Link to={`services${service.link}`}>{service.option}</Link>
-                    </li>
-                  ))}
-                </ul>
+        {listElement.map((element, index) =>
+          // rendering nav element if they have dropdown
+          element.dropdown ? (
+            <li className="relative group" id={element.id} key={element.id}>
+              <button
+                onClick={() => setIsActive(!isActive)}
+                className="hover:text-blue-500 flex items-center"
+              >
+                <Link to="services/income-tax-audit">{element.name}</Link>
+                <ChevronDown className="ml-1 w-4 h-4" />
+              </button>
+              {/* Dropdown Menu */}
+              <ul
+                className={`p-2 md:py-5 space-y-2 absolute z-50 left-0 mt-2 w-80 h-80 bg-white text-black overflow-y-auto shadow-md font-semibold  ${
+                  isActive ? "visible" : "invisible"
+                } group-hover:opacity-100 group-hover:visible transition duration-300 ease-in-out`}
+              >
+                {element.children.map((service, index) => (
+                  <li
+                    key={service.id}
+                    className="hover:bg-gray-100 hover:text-blue-500 hover:translate-x-2 transform transition-transform duration-300 ease-in-out"
+                  >
+                    <Link to={`services${service.link}`}>{service.option}</Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ) : (
+            // rendering nav elements if they don't have dropdown
+            <Link to={element.link}>
+              <li key={element.id} id={element.id}>
+                {element.name}
               </li>
-            ):
-            // rendering nav elements if they don't have dropdown 
-            (
-              <Link to={element.link}><li key={element.id} id={element.id}>{element.name}</li></Link>
-            )
-          ))}
-          
-        </ul>
-    )
-  }
+            </Link>
+          )
+        )}
+      </ul>
+    );
+  };
 
   return (
     <>
       <nav className=" md:flex justify-center items-center">
         <div className="hidden md:flex justify-between items-center md:w-full md:px-10 md:h-20">
-
-        {/* Logo */}
-        <div id="logo" className="md:h-20">
-          <img
-            className="md:w-full md:h-full object-contain"
-            src="/Images/youtaxindialogo.png"
-          />
+          {/* Logo */}
+          <div id="logo" className="md:h-20">
+            <img
+              className="md:w-full md:h-full object-contain"
+              src="/Images/youtaxindialogo.png"
+            />
+          </div>
+          {/* Menu items */}
+          {renderMenu()}
+          <button
+            id="reserve-puja-btn"
+            className="bg-amber-300 md:px-10 py-2 rounded-2xl"
+          >
+            Button
+          </button>
         </div>
-         {/* Menu items */}
-        {renderMenu()}
-        <button
-          id="reserve-puja-btn"
-          className="bg-amber-300 md:px-10 py-2 rounded-2xl"
-        >
-          Button
-        </button>
-        </div>
-         {/* Mobile Hamburger */}
+        {/* Mobile Hamburger */}
         <div className="md:hidden flex justify-between px-5 items-center h-[5vh] z-50">
           <button onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X size={35} /> : <Menu size={35} />}
           </button>
-          <div className="text-center w-1/4 h-[5vh]  text-2xl font-bold"><img className="w-full h-full" src="/Images/youtaxindialogo.png" alt="youtax logo" /></div>
+          <div className="text-center w-1/4 h-[5vh]  text-2xl font-bold">
+            <img
+              className="w-full h-full"
+              src="/Images/youtaxindialogo.png"
+              alt="youtax logo"
+            />
+          </div>
         </div>
-         {/* Mobile Menu */}
-        <div className={`md:hidden bg-white shadow-md absolute top-8 z-50 w-full pb-4 px-8  transition-all duration-300 ease-in-out ${isOpen ? "opacity-100" : "opacity-0 py-0"}`}>
+        {/* Mobile Menu */}
+        <div
+          className={`md:hidden bg-white shadow-md absolute top-8 z-50 w-full pb-4 px-8  transition-all duration-300 ease-in-out ${
+            isOpen ? "opacity-100" : "opacity-0 py-0"
+          }`}
+        >
           {renderMenu()}
         </div>
       </nav>
